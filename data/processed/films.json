@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "title": "A New Hope",
+        "episode_id": 4,
+        "director": "George Lucas",
+        "release_date": "1977-05-25"
+    },
+    {
+        "id": 2,
+        "title": "The Empire Strikes Back",
+        "episode_id": 5,
+        "director": "Irvin Kershner",
+        "release_date": "1980-05-17"
+    },
+    {
+        "id": 3,
+        "title": "Return of the Jedi",
+        "episode_id": 6,
+        "director": "Richard Marquand",
+        "release_date": "1983-05-25"
+    },
+    {
+        "id": 4,
+        "title": "The Phantom Menace",
+        "episode_id": 1,
+        "director": "George Lucas",
+        "release_date": "1999-05-19"
+    },
+    {
+        "id": 5,
+        "title": "Attack of the Clones",
+        "episode_id": 2,
+        "director": "George Lucas",
+        "release_date": "2002-05-16"
+    },
+    {
+        "id": 6,
+        "title": "Revenge of the Sith",
+        "episode_id": 3,
+        "director": "George Lucas",
+        "release_date": "2005-05-19"
+    },
+    {
+        "id": 7,
+        "title": "The Force Awakens",
+        "episode_id": 7,
+        "director": "J. J. Abrams",
+        "release_date": "2015-12-11"
+    }
+]

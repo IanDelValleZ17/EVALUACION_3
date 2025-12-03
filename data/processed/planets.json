@@ -1,0 +1,429 @@
+[
+    {
+        "id": 1,
+        "name": "Tatooine",
+        "climate": "arid",
+        "terrain": "desert",
+        "population": "200000"
+    },
+    {
+        "id": 2,
+        "name": "Alderaan",
+        "climate": "temperate",
+        "terrain": "grasslands, mountains",
+        "population": "2000000000"
+    },
+    {
+        "id": 3,
+        "name": "Yavin IV",
+        "climate": "temperate, tropical",
+        "terrain": "jungle, rainforests",
+        "population": "1000"
+    },
+    {
+        "id": 4,
+        "name": "Hoth",
+        "climate": "frozen",
+        "terrain": "tundra, ice caves, mountain ranges",
+        "population": "unknown"
+    },
+    {
+        "id": 5,
+        "name": "Dagobah",
+        "climate": "murky",
+        "terrain": "swamp, jungles",
+        "population": "unknown"
+    },
+    {
+        "id": 6,
+        "name": "Bespin",
+        "climate": "temperate",
+        "terrain": "gas giant",
+        "population": "6000000"
+    },
+    {
+        "id": 7,
+        "name": "Endor",
+        "climate": "temperate",
+        "terrain": "forests, mountains, lakes",
+        "population": "30000000"
+    },
+    {
+        "id": 8,
+        "name": "Naboo",
+        "climate": "temperate",
+        "terrain": "grassy hills, swamps, forests, mountains",
+        "population": "4500000000"
+    },
+    {
+        "id": 9,
+        "name": "Coruscant",
+        "climate": "temperate",
+        "terrain": "cityscape, mountains",
+        "population": "1000000000000"
+    },
+    {
+        "id": 10,
+        "name": "Kamino",
+        "climate": "temperate",
+        "terrain": "ocean",
+        "population": "1000000000"
+    },
+    {
+        "id": 11,
+        "name": "Geonosis",
+        "climate": "temperate, arid",
+        "terrain": "rock, desert, mountain, barren",
+        "population": "100000000000"
+    },
+    {
+        "id": 12,
+        "name": "Utapau",
+        "climate": "temperate, arid, windy",
+        "terrain": "scrublands, savanna, canyons, sinkholes",
+        "population": "95000000"
+    },
+    {
+        "id": 13,
+        "name": "Mustafar",
+        "climate": "hot",
+        "terrain": "volcanoes, lava rivers, mountains, caves",
+        "population": "20000"
+    },
+    {
+        "id": 14,
+        "name": "Kashyyyk",
+        "climate": "tropical",
+        "terrain": "jungle, forests, lakes, rivers",
+        "population": "45000000"
+    },
+    {
+        "id": 15,
+        "name": "Polis Massa",
+        "climate": "artificial temperate ",
+        "terrain": "airless asteroid",
+        "population": "1000000"
+    },
+    {
+        "id": 16,
+        "name": "Mygeeto",
+        "climate": "frigid",
+        "terrain": "glaciers, mountains, ice canyons",
+        "population": "19000000"
+    },
+    {
+        "id": 17,
+        "name": "Felucia",
+        "climate": "hot, humid",
+        "terrain": "fungus forests",
+        "population": "8500000"
+    },
+    {
+        "id": 18,
+        "name": "Cato Neimoidia",
+        "climate": "temperate, moist",
+        "terrain": "mountains, fields, forests, rock arches",
+        "population": "10000000"
+    },
+    {
+        "id": 19,
+        "name": "Saleucami",
+        "climate": "hot",
+        "terrain": "caves, desert, mountains, volcanoes",
+        "population": "1400000000"
+    },
+    {
+        "id": 20,
+        "name": "Stewjon",
+        "climate": "temperate",
+        "terrain": "grass",
+        "population": "unknown"
+    },
+    {
+        "id": 21,
+        "name": "Eriadu",
+        "climate": "polluted",
+        "terrain": "cityscape",
+        "population": "22000000000"
+    },
+    {
+        "id": 22,
+        "name": "Corellia",
+        "climate": "temperate",
+        "terrain": "plains, urban, hills, forests",
+        "population": "3000000000"
+    },
+    {
+        "id": 23,
+        "name": "Rodia",
+        "climate": "hot",
+        "terrain": "jungles, oceans, urban, swamps",
+        "population": "1300000000"
+    },
+    {
+        "id": 24,
+        "name": "Nal Hutta",
+        "climate": "temperate",
+        "terrain": "urban, oceans, swamps, bogs",
+        "population": "7000000000"
+    },
+    {
+        "id": 25,
+        "name": "Dantooine",
+        "climate": "temperate",
+        "terrain": "oceans, savannas, mountains, grasslands",
+        "population": "1000"
+    },
+    {
+        "id": 26,
+        "name": "Bestine IV",
+        "climate": "temperate",
+        "terrain": "rocky islands, oceans",
+        "population": "62000000"
+    },
+    {
+        "id": 27,
+        "name": "Ord Mantell",
+        "climate": "temperate",
+        "terrain": "plains, seas, mesas",
+        "population": "4000000000"
+    },
+    {
+        "id": 28,
+        "name": "unknown",
+        "climate": "unknown",
+        "terrain": "unknown",
+        "population": "unknown"
+    },
+    {
+        "id": 29,
+        "name": "Trandosha",
+        "climate": "arid",
+        "terrain": "mountains, seas, grasslands, deserts",
+        "population": "42000000"
+    },
+    {
+        "id": 30,
+        "name": "Socorro",
+        "climate": "arid",
+        "terrain": "deserts, mountains",
+        "population": "300000000"
+    },
+    {
+        "id": 31,
+        "name": "Mon Cala",
+        "climate": "temperate",
+        "terrain": "oceans, reefs, islands",
+        "population": "27000000000"
+    },
+    {
+        "id": 32,
+        "name": "Chandrila",
+        "climate": "temperate",
+        "terrain": "plains, forests",
+        "population": "1200000000"
+    },
+    {
+        "id": 33,
+        "name": "Sullust",
+        "climate": "superheated",
+        "terrain": "mountains, volcanoes, rocky deserts",
+        "population": "18500000000"
+    },
+    {
+        "id": 34,
+        "name": "Toydaria",
+        "climate": "temperate",
+        "terrain": "swamps, lakes",
+        "population": "11000000"
+    },
+    {
+        "id": 35,
+        "name": "Malastare",
+        "climate": "arid, temperate, tropical",
+        "terrain": "swamps, deserts, jungles, mountains",
+        "population": "2000000000"
+    },
+    {
+        "id": 36,
+        "name": "Dathomir",
+        "climate": "temperate",
+        "terrain": "forests, deserts, savannas",
+        "population": "5200"
+    },
+    {
+        "id": 37,
+        "name": "Ryloth",
+        "climate": "temperate, arid, subartic",
+        "terrain": "mountains, valleys, deserts, tundra",
+        "population": "1500000000"
+    },
+    {
+        "id": 38,
+        "name": "Aleen Minor",
+        "climate": "unknown",
+        "terrain": "unknown",
+        "population": "unknown"
+    },
+    {
+        "id": 39,
+        "name": "Vulpter",
+        "climate": "temperate, artic",
+        "terrain": "urban, barren",
+        "population": "421000000"
+    },
+    {
+        "id": 40,
+        "name": "Troiken",
+        "climate": "unknown",
+        "terrain": "desert, tundra, rainforests, mountains",
+        "population": "unknown"
+    },
+    {
+        "id": 41,
+        "name": "Tund",
+        "climate": "unknown",
+        "terrain": "barren, ash",
+        "population": "0"
+    },
+    {
+        "id": 42,
+        "name": "Haruun Kal",
+        "climate": "temperate",
+        "terrain": "toxic cloudsea, plateaus, volcanoes",
+        "population": "705300"
+    },
+    {
+        "id": 43,
+        "name": "Cerea",
+        "climate": "temperate",
+        "terrain": "verdant",
+        "population": "450000000"
+    },
+    {
+        "id": 44,
+        "name": "Glee Anselm",
+        "climate": "tropical, temperate",
+        "terrain": "lakes, islands, swamps, seas",
+        "population": "500000000"
+    },
+    {
+        "id": 45,
+        "name": "Iridonia",
+        "climate": "unknown",
+        "terrain": "rocky canyons, acid pools",
+        "population": "unknown"
+    },
+    {
+        "id": 46,
+        "name": "Tholoth",
+        "climate": "unknown",
+        "terrain": "unknown",
+        "population": "unknown"
+    },
+    {
+        "id": 47,
+        "name": "Iktotch",
+        "climate": "arid, rocky, windy",
+        "terrain": "rocky",
+        "population": "unknown"
+    },
+    {
+        "id": 48,
+        "name": "Quermia",
+        "climate": "unknown",
+        "terrain": "unknown",
+        "population": "unknown"
+    },
+    {
+        "id": 49,
+        "name": "Dorin",
+        "climate": "temperate",
+        "terrain": "unknown",
+        "population": "unknown"
+    },
+    {
+        "id": 50,
+        "name": "Champala",
+        "climate": "temperate",
+        "terrain": "oceans, rainforests, plateaus",
+        "population": "3500000000"
+    },
+    {
+        "id": 51,
+        "name": "Mirial",
+        "climate": "unknown",
+        "terrain": "deserts",
+        "population": "unknown"
+    },
+    {
+        "id": 52,
+        "name": "Serenno",
+        "climate": "unknown",
+        "terrain": "rainforests, rivers, mountains",
+        "population": "unknown"
+    },
+    {
+        "id": 53,
+        "name": "Concord Dawn",
+        "climate": "unknown",
+        "terrain": "jungles, forests, deserts",
+        "population": "unknown"
+    },
+    {
+        "id": 54,
+        "name": "Zolan",
+        "climate": "unknown",
+        "terrain": "unknown",
+        "population": "unknown"
+    },
+    {
+        "id": 55,
+        "name": "Ojom",
+        "climate": "frigid",
+        "terrain": "oceans, glaciers",
+        "population": "500000000"
+    },
+    {
+        "id": 56,
+        "name": "Skako",
+        "climate": "temperate",
+        "terrain": "urban, vines",
+        "population": "500000000000"
+    },
+    {
+        "id": 57,
+        "name": "Muunilinst",
+        "climate": "temperate",
+        "terrain": "plains, forests, hills, mountains",
+        "population": "5000000000"
+    },
+    {
+        "id": 58,
+        "name": "Shili",
+        "climate": "temperate",
+        "terrain": "cities, savannahs, seas, plains",
+        "population": "unknown"
+    },
+    {
+        "id": 59,
+        "name": "Kalee",
+        "climate": "arid, temperate, tropical",
+        "terrain": "rainforests, cliffs, canyons, seas",
+        "population": "4000000000"
+    },
+    {
+        "id": 60,
+        "name": "Umbara",
+        "climate": "unknown",
+        "terrain": "unknown",
+        "population": "unknown"
+    },
+    {
+        "id": 61,
+        "name": "Jakku",
+        "climate": "unknown",
+        "terrain": "deserts",
+        "population": "unknown"
+    }
+]
